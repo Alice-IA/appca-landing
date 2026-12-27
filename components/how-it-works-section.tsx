@@ -27,7 +27,7 @@ const STEPS: StepItem[] = [
       "Desde tu panel defines el nombre de tu negocio, colores, sellos y el premio. Queda lista en 3 minutos.",
     imageSrc: "/images/step-1-design.png",
     imageAlt:
-      "Laptop mostrando el panel de Pulso para diseñar la tarjeta digital",
+      "Laptop mostrando el panel de Appca para diseñar la tarjeta digital",
     variant: "laptop",
   },
   {
@@ -609,7 +609,7 @@ export function HowItWorksSection() {
                       >
                         <Image
                           src={step.imageSrc}
-                          alt={step.imageAlt}
+                          alt={st.imageAlt}
                           fill
                           sizes="200px"
                           className="object-contain"
@@ -619,7 +619,7 @@ export function HowItWorksSection() {
                       <div className="relative h-[160px] w-[212px]">
                         <Image
                           src={step.imageSrc}
-                          alt={step.imageAlt}
+                          alt={st.imageAlt}
                           fill
                           sizes="240px"
                           className="object-contain"
@@ -629,7 +629,7 @@ export function HowItWorksSection() {
                       <div className="relative h-[156px] w-[156px]">
                         <Image
                           src={step.imageSrc}
-                          alt={step.imageAlt}
+                          alt={st.imageAlt}
                           fill
                           sizes="180px"
                           className="object-contain"

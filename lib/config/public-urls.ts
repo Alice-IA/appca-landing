@@ -12,12 +12,14 @@ function trimTrailingSlash(url: string | undefined): string {
 }
 
 export function getDashboardUrl(): string {
-  return trimTrailingSlash(process.env.NEXT_PUBLIC_DASHBOARD_URL);
+  return (
+    trimTrailingSlash(process.env.NEXT_PUBLIC_DASHBOARD_URL) ||
+    "https://dashboard.appca.app"
+  );
 }
 
 export function getDashboardLoginHref(): string {
-  const dashboardBase = getDashboardUrl();
-  return dashboardBase ? `${dashboardBase}/login` : "/login";
+  return `${getDashboardUrl()}/login`;
 }
 
 export function getScanAppUrl(): string {

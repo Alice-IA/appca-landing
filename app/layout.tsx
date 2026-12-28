@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import type { ReactNode } from "react";
 import { LocaleProvider } from "@/components/locale-provider";
+import { SiteFooter } from "@/components/site-footer";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -35,7 +36,10 @@ export default function LandingRootLayout({
         suppressHydrationWarning
         className="min-h-full flex flex-col bg-[#fbf4f6] text-[#17171d]"
       >
-        <LocaleProvider>{children}</LocaleProvider>
+        <LocaleProvider>
+          {children}
+          <SiteFooter />
+        </LocaleProvider>
       </body>
     </html>
   );

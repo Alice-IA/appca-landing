@@ -55,6 +55,22 @@ export interface AuthCopy {
   resetDemo: string;
 }
 
+export interface FooterCopy {
+  copyright: string;
+  termsLabel: string;
+}
+
+export const FOOTER_COPY: Record<Locale, FooterCopy> = {
+  es: {
+    copyright: "© Appca · Todos los derechos reservados.",
+    termsLabel: "Términos y Condiciones",
+  },
+  en: {
+    copyright: "© Appca · All rights reserved.",
+    termsLabel: "Terms and Conditions",
+  },
+};
+
 export const HERO_COPY: Record<Locale, HeroCopy> = {
   es: {
     nav: [

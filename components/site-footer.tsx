@@ -11,7 +11,16 @@ export function SiteFooter() {
   return (
     <footer className="w-full border-t border-[#18181f]/8 bg-[#fbf4f6] px-5 py-6 sm:px-8">
       <p className="mx-auto flex max-w-[1140px] flex-wrap items-center justify-center gap-x-2 gap-y-1 text-center text-[12.5px] leading-relaxed text-[#17171d]/65">
-        <span>{copy.copyright}</span>
+        <span className="inline-flex items-center gap-1.5">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/appca-symbol.svg"
+            alt=""
+            aria-hidden="true"
+            className="h-[12px] w-auto shrink-0"
+          />
+          <span>{copy.copyright}</span>
+        </span>
         <span aria-hidden="true" className="text-[#17171d]/30">
           |
         </span>
